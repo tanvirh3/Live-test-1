@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Study Python",
+        "description": "Finish basics",
+        "completed": false
+    },
+    {
+        "title": "Do homework",
+        "description": "Math chapter",
+        "completed": true
+    },
+    {
+        "title": "Module 5",
+        "description": "Completed all item",
+        "completed": false
+    },
+    {
+        "title": "Live test 1",
+        "description": "Attend and finish test.",
+        "completed": true
+    }
+]
